@@ -1,22 +1,47 @@
-# Otun Gideon — Portfolio
+# Otun Gideon — Personal Portfolio
 
-A responsive, dark-themed personal portfolio built with HTML, CSS and vanilla JavaScript.
+Welcome to my personal portfolio! This website showcases my background, technical skills, projects, and journey as an aspiring **Machine Learning Engineer**.
 
-## Run locally
-Open `index.html` in a browser, or use the VS Code Live Server extension.
+## About Me
 
-## Before publishing
-1. Replace `YOUR_EMAIL@example.com` in `index.html` with your professional email.
-2. Add your LinkedIn profile link when available.
-3. Confirm that each project description and technology tag reflects work you have actually completed.
-4. Add a PDF CV to `assets/` and add a download link if desired.
-5. Confirm the GitHub repository link for the churn project.
+I'm a Computer Engineering student with a growing interest in Machine Learning, Artificial Intelligence, and software development. I enjoy building practical projects, exploring data-driven solutions, and continuously improving my technical skills.
 
-## Publish with GitHub Pages
-1. Push this project to a public GitHub repository.
-2. Open the repository's **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then save.
-5. Wait for GitHub Pages to publish the site.
+## Technologies
 
-This is a static site and does not require a backend.
+- Python
+- Scikit-learn
+- TensorFlow / CNN (currently learning)
+- Git & GitHub
+
+## Featured Projects
+
+### 1. Customer Churn Prediction
+A machine learning project focused on predicting customer churn using classification algorithms, data preprocessing, model evaluation, and deployment with FastAPI.
+
+### 2. MNIST Digit Recognition
+An ongoing learning project exploring Convolutional Neural Networks (CNNs) for handwritten digit classification.
+
+### 3. Only Girls
+A female-focused wellbeing and lifestyle platform, contributing to its website development and user experience.
+
+## Portfolio Features
+
+- Responsive design for desktop and mobile.
+- Introduction and professional profile.
+- Technical skills and project showcase.
+- Experience and learning journey.
+- Contact links to email, GitHub, and LinkedIn.
+
+## Connect With Me
+
+- **GitHub:** https://github.com/GiantReborn
+- **LinkedIn:** https://www.linkedin.com/in/otun-gideon-5009a6397/
+- **Email:** otungideon@gmail.com
+
+## Live Website
+
+Coming soon!
+
+---
+
+*Built with HTML, CSS, and JavaScript. Continuously learning, building, and growing.*
